@@ -1,0 +1,5 @@
+model,accuracy
+Logistic count,0.2
+Logistic TFIDF,0.26666666666666666
+Naive bayes Count,0.2
+Naive bayes TFIDF,0.26666666666666666
